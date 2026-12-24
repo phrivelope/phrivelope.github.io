@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天麻传媒樱花_樱花季影像策划_内容营销与拍摄服务</title>
+<meta name="description" content="天麻传媒樱花专注樱花季内容创作，提供樱花主题影像策划、品牌短视频拍摄、达人内容营销与线下樱花活动执行，助力品牌在春季传播中获得关注。">
+<meta name="keywords" content="天麻传媒樱花,樱花季影像策划,樱花内容营销,天麻传媒">
+<link rel="canonical" href="https://www.tianma-cherry.com/">
+<meta property="og:title" content="天麻传媒樱花_樱花季影像策划_内容营销与拍摄服务">
+<meta property="og:description" content="天麻传媒樱花，专注樱花季影像创作与品牌内容营销，从脚本、拍摄到投放一体化执行。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天麻传媒樱花",
+  "alternateName": "天麻传媒",
+  "url": "https://www.tianma-cherry.com/",
+  "description": "天麻传媒樱花是专注樱花季影像策划与内容营销的传媒品牌，提供短视频拍摄、达人合作、活动执行与传播投放服务。",
+  "foundingDate": "2019-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "江苏",
+    "addressLocality": "南京"
+  },
+  "sameAs": [
+    "https://www.tianma-cherry.com/about",
+    "https://www.tianma-cherry.com/works"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#e8577a;
+  --brand-deep:#b8325a;
+  --brand-soft:#fdeaf0;
+  --ink:#1d2433;
+  --ink-soft:#4b5566;
+  --line:#e6e8ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#2f6f8f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+  --shadow-lg:0 18px 46px rgba(184,50,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:999;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.1rem,2.2vw,1.45rem);
+  font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem .1rem;border-radius:6px;transition:color .2s,background .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);background:var(--brand-soft)}
+.main-nav a[aria-current="true"]{color:var(--brand-deep)}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(720px 420px at 82% 12%,rgba(232,87,122,.20),transparent 62%),
+    radial-gradient(620px 420px at 8% 88%,rgba(47,111,143,.16),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#fdf4f7 55%,#eef4f8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(232,87,122,.13) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.7;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero-tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.05em;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.hero-desc{color:var(--ink-soft);font-size:clamp(1rem,1.3vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-lg)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-deep)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(232,87,122,.45);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-1.1rem;left:-.6rem;background:#fff;border-radius:14px;
+  padding:.8rem 1.1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);
+}
+.hero-badge strong{color:var(--brand-deep);font-size:1.15rem;display:block}
+
+/* 数字条 */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0}
+.stat{text-align:center;padding:.6rem;border-radius:12px;transition:background .2s}
+.stat:hover{background:var(--brand-soft)}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);letter-spacing:.02em}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:clamp(3rem,6vw,5.2rem) 0}
+.section-head{max-width:46em;margin-bottom:2.4rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.1rem)}
+.section-head p{color:var(--ink-soft)}
+
+/* 服务网格 */
+.services{background:var(--bg)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 22px 44px rgba(29,36,51,.12);border-color:rgba(232,87,122,.4)}
+.card-icon{
+  width:2.9rem;height:2.9rem;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.3rem;margin-bottom:1rem;color:var(--brand-deep);
+}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.8rem}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* 案例展示 + 筛选 */
+.works{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,87,122,.3)}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.5rem}
+.work{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.74rem;font-weight:700;color:var(--accent);background:#eef4f8;padding:.16rem .6rem;border-radius:999px}
+.work h3{font-size:1.03rem;margin:0}
+.work p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.work-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.83rem;color:var(--ink-soft)}
+.save-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s}
+.save-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.save-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty-tip{display:none;padding:2.4rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 流程 */
+.process{background:linear-gradient(180deg,#fdf4f7 0%,var(--bg) 100%)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  position:relative;box-shadow:var(--shadow);transition:transform .25s;
+}
+.step:hover{transform:translateY(-5px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* 评论/口碑 */
+.voices{background:#fff}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.voice{
+  background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  position:relative;transition:box-shadow .25s;
+}
+.voice:hover{box-shadow:var(--shadow)}
+.voice::before{content:"“";font-size:3rem;color:var(--brand);opacity:.28;line-height:1;font-family:Georgia,serif}
+.voice p{font-size:.95rem;color:var(--ink-soft)}
+.voice-who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-weight:700;font-size:.9rem}
+.voice-who b{display:block;font-size:.9rem}
+.voice-who span{font-size:.78rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{background:var(--bg)}
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:rgba(232,87,122,.5);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .plus{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* 联系 */
+.contact{background:linear-gradient(160deg,#1d2433 0%,#2b3a52 100%);color:#eef1f7}
+.contact .section-head h2{color:#fff}
+.contact .section-head p{color:#c3cbdc}
+.contact .eyebrow{color:#f6a2b9}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem}
+.search-box input{
+  flex:1;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.95rem;outline:none;
+}
+.search-box input::placeholder{color:#a9b4c8}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(232,87,122,.25)}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:12px;padding:.75rem 1.3rem;
+  font-weight:700;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.search-result{font-size:.88rem;color:#c3cbdc;min-height:1.5em}
+.contact-info{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.contact-info li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:1rem 1.2rem}
+.contact-info b{display:block;font-size:.82rem;color:#f6a2b9;letter-spacing:.08em;margin-bottom:.2rem}
+.contact-info span{font-size:.95rem;color:#e4e9f3}
+
+/* 页脚 */
+.site-footer{background:#141924;color:#a9b4c8;padding:2.6rem 0 1.8rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-deep)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141924;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .28s;z-index:120;white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding-top:2.4rem}
+  .hero-figure{order:-1}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 0 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;width:min(1180px,92vw);margin-inline:auto}
+  .main-nav a{display:block;padding:.6rem .4rem;font-size:1rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.4rem;padding:1.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:.5rem;bottom:-.9rem}
+}
+@media (max-width:430px){
+  .btn{padding:.7rem 1.2rem;font-size:.9rem}
+  .work-meta{flex-direction:column;align-items:flex-start;gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-dot"></span>天麻传媒樱花</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#about">品牌定位</a></li>
+        <li><a href="#services">业务服务</a></li>
+        <li><a href="#works">樱花案例</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#voices">客户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">樱花季内容 · 影像策划 · 品牌传播</span>
+        <h1 id="hero-title">天麻传媒樱花，让<em>樱花季</em>成为品牌的黄金表达窗口</h1>
+        <p class="hero-desc">天麻传媒樱花是一支专注春季与樱花主题内容的创作团队。我们围绕樱花季的时令情绪、城市花景与消费场景，为品牌提供从创意脚本、实景拍摄、达人选配到投放复盘的完整内容方案，让樱花季影像策划真正转化为可被记住的品牌资产。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看樱花案例</a>
+          <a class="btn btn-ghost" href="#contact">预约档期沟通</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1200&q=80" alt="天麻传媒樱花团队在樱花树下拍摄品牌短片的工作场景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge"><strong>7 年</strong>樱花季内容创作经验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>320+</b><span>樱花主题影像项目</span></div>
+      <div class="stat"><b>46</b><span>合作品牌与机构</span></div>
+      <div class="stat"><b>1.8亿</b><span>樱花内容累计曝光</span></div>
+      <div class="stat"><b>72小时</b><span>快速素材交付能力</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="services" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Positioning</span>
+        <h2 id="about-title">天麻传媒樱花在做什么</h2>
+        <p>樱花季短、花开快、审美要求高，传统广告语言的效率在此刻被放大。天麻传媒樱花把创作重心放在「时令内容」上：用樱花作为视觉线索，让品牌信息进入真实的生活场景，而不是被生硬地贴在画面里。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✿</div>
+          <h3>樱花季创意策划</h3>
+          <p>结合花期节点与城市花景分布，完成主题定位、视觉风格、脚本结构与人设设定，让方案在拍摄前就具备传播逻辑。天麻传媒樱花重视花期的真实性与画面节奏，避免千篇一律的樱花滤镜。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="0" data-count="128" type="button">♥ 喜欢 <span class="num">128</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>实景影像拍摄</h3>
+          <p>覆盖樱花公园、街巷、门店与自然花道等场景，提供摄影与短视频双线拍摄。团队常备移动灯光与收音方案，保证花雨、逆光、夜樱等特殊条件仍能稳定产出可用素材。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="1" data-count="96" type="button">♥ 喜欢 <span class="num">96</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>达人内容合作</h3>
+          <p>根据品牌调性匹配生活方式、旅行与穿搭类创作者，完成樱花内容营销的达人筛选、拍摄陪同与内容审核。我们更看重真实互动质量，而不是单纯的粉丝数字。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="2" data-count="154" type="button">♥ 喜欢 <span class="num">154</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">↗</div>
+          <h3>传播与投放复盘</h3>
+          <p>将樱花内容按平台特性切分为长片、竖版短片与图文素材，配合节点排期进行分发，并在结束后提供数据复盘，帮助品牌把一次春季传播沉淀为可复用的内容方法。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="3" data-count="112" type="button">♥ 喜欢 <span class="num">112</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="works-title">天麻传媒樱花近期案例</h2>
+        <p>以下项目均在真实花期窗口内完成拍摄与交付。可按内容类型筛选，查看不同场景下的樱花主题创作思路。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部案例</button>
+        <button class="filter-btn" data-filter="brand" type="button">品牌短片</button>
+        <button class="filter-btn" data-filter="store" type="button">门店内容</button>
+        <button class="filter-btn" data-filter="city" type="button">城市花景</button>
+        <button class="filter-btn" data-filter="kol" type="button">达人合作</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="樱花主题品牌短片拍摄现场，模特在花树下展示春季产品" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">品牌短片</span><span class="tag">花期 5 天</span></div>
+            <h3>春季新品樱花主题短片</h3>
+            <p>以「花落之前」为主线，拍摄产品与花雨的互动细节，成片在多个平台完成统一分发。</p>
+            <div class="work-meta"><span>播放 86 万</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="work" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="樱花季门店橱窗布景与手冲咖啡特写，用于樱花主题内容拍摄" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">门店内容</span><span class="tag">橱窗改造</span></div>
+            <h3>咖啡馆樱花季视觉内容</h3>
+            <p>围绕樱花限定饮品设计拍摄动线，橱窗、吧台与座位区形成连续的画面语言。</p>
+            <div class="work-meta"><span>探店 42 篇</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="work" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=800&q=80" alt="城市樱花大道与行人穿行的春日街景画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">城市花景</span><span class="tag">航拍</span></div>
+            <h3>城市樱花地标影像档案</h3>
+            <p>记录多个樱花观赏点的花期变化，为城市文旅与品牌联动提供可复用的实景素材库。</p>
+            <div class="work-meta"><span>素材 1,200 条</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="work" data-cat="kol">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="达人在樱花林间进行生活方式内容拍摄，自然光下的构图" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">达人合作</span><span class="tag">生活方式</span></div>
+            <h3>樱花季达人内容矩阵</h3>
+            <p>组织 18 位生活方式创作者同步产出樱花主题内容，统一视觉风格并保留个体表达。</p>
+            <div class="work-meta"><span>互动 12.4 万</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=80" alt="樱花与光线构成的氛围画面，用于春季品牌形象片" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">品牌短片</span><span class="tag">夜樱灯光</span></div>
+            <h3>夜樱光影品牌形象片</h3>
+            <p>在夜间灯光条件下完成拍摄，展现樱花与城市灯影的层次，适配大屏与线上双版本。</p>
+            <div class="work-meta"><span>播放 54 万</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="work" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="樱花季服饰门店陈列与春日试穿场景内容拍摄" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="work-tags"><span class="tag">门店内容</span><span class="tag">春季上新</span></div>
+            <h3>服饰门店樱花上新内容</h3>
+            <p>把上新节奏与花期对齐，拍摄试穿、陈列与街拍三段内容，提升到店转化效率。</p>
+            <div class="work-meta"><span>到店提升 31%</span><button class="save-btn" type="button">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂无符合该类型的天麻传媒樱花园案例，请切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <section id="process" class="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="process-title">樱花季项目怎么推进</h2>
+        <p>花期不等人。天麻传媒樱花把合作拆成四个可压缩的阶段，根据花况与天气灵活调整，确保内容在最佳花期完成。</p>
+      </div>
+      <div class="timeline">
+        <article class="step"><h3>需求对齐</h3><p>明确传播目标、目标人群与核心信息，确认可用花期窗口与预算区间，形成一页式需求简报。</p></article>
+        <article class="step"><h3>创意与勘景</h3><p>输出脚本与分镜，实地确认花况、光线与动线。天麻传媒樱花会同步给出备选场景，降低天气风险。</p></article>
+        <article class="step"><h3>拍摄与制作</h3><p>按脚本执行拍摄，当天回传素材预览。剪辑、调色与字幕包装在约定周期内完成初版交付。</p></article>
+        <article class="step"><h3>分发与复盘</h3><p>按平台规格切分版本，配合节点投放，并在项目结束后提供数据复盘与素材归档说明。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Client Voices</span>
+        <h2 id="voices-title">合作方如何评价天麻传媒樱花</h2>
+        <p>来自品牌方、门店运营与城市文旅项目的真实反馈，关注点集中在花期响应速度与内容质感。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>去年樱花季时间很紧，天麻传媒樱花在两天内给出脚本和勘景方案，成片里花雨的比例和产品出镜的节奏把握得很稳。</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">李</span><div><b>李女士</b><span>消费品牌市场负责人</span></div></div>
+        </article>
+        <article class="voice">
+          <p>我们更在意门店内容的真实感。天麻传媒樱花没有把画面拍成广告，而是让客人在樱花氛围里自然出现，后续到店数据确实有变化。</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">周</span><div><b>周先生</b><span>连锁咖啡品牌运营</span></div></div>
+        </article>
+        <article class="voice">
+          <p>城市樱花素材库的建设比预想中更有价值，第二年我们复用了一半以上素材，节省了大量重拍成本。</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈女士</b><span>文旅项目内容策划</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于樱花季内容的常见问题</h2>
+        <p>整理自客户沟通中最常被提及的疑问，帮助你在最短时间内判断合作方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">樱花季拍摄需要提前多久预约？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议在花期前四到六周沟通需求，为脚本确认与勘景预留时间。若时间紧张，天麻传媒樱花也支持在确认后的 72 小时内启动拍摄。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到下雨或花期提前会怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会同时准备室内或棚内备选方案，并保留一次免费改期机会。花期提前时，将优先调整拍摄顺序，保证核心镜头在最佳花况下完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只拍摄竖版短视频可以吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全可以。竖版内容是天麻传媒樱花樱花内容营销中的常见交付形态，我们会按平台构图习惯设计机位与景别，同时保留横版素材方便后续复用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否包含达人筛选与对接？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包含。我们会基于品牌调性提供候选达人清单与内容风格参考，并参与拍摄陪同、内容审核与发布排期协调。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Get in Touch</span>
+        <h2 id="contact-title">预约天麻传媒樱花档期</h2>
+        <p>花期窗口有限，建议尽早锁定拍摄日期。也可以先检索你所在城市的樱花点位，了解我们目前覆盖的拍摄区域。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="search-box">
+            <label for="citySearch" class="sr-only" style="position:absolute;left:-9999px">输入城市名检索樱花拍摄点位</label>
+            <input type="search" id="citySearch" placeholder="输入城市，如：南京、武汉、杭州" autocomplete="off">
+            <button type="button" id="searchBtn">检索</button>
+          </div>
+          <p class="search-result" id="searchResult" role="status" aria-live="polite">我们已覆盖 18 座城市的樱花拍摄点位，输入城市名即可查看。</p>
+        </div>
+        <ul class="contact-info">
+          <li><b>合作邮箱</b><span>hello@tianma-cherry.com</span></li>
+          <li><b>项目咨询</b><span>工作日 9:30—18:30，花期期间延长至 20:00</span></li>
+          <li><b>工作地点</b><span>江苏南京 · 秦淮区，支持跨省拍摄执行</span></li>
+          <li><b>档期提示</b><span>每年三月至四月为高峰期，建议提前锁定拍摄窗口</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天麻传媒樱花</h3>
+        <p>专注樱花季影像策划与内容营销的传媒品牌，从创意、拍摄到投放，为品牌提供完整春季内容解决方案。以真实花期为坐标，让内容在恰当的时间抵达恰当的人。</p>
+      </div>
+      <div>
+        <h3>业务方向</h3>
+        <ul>
+          <li><a href="#services">樱花季创意策划</a></li>
+          <li><a href="#services">实景影像拍摄</a></li>
+          <li><a href="#services">达人内容合作</a></li>
+          <li><a href="#services">传播与投放复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌定位</a></li>
+          <li><a href="#works">樱花案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天麻传媒樱花 · 保留所有权利</span>
+      <span><a href="#top">回到页面顶部</a> · 本页内容由天麻传媒樱花团队维护</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 进度条
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var top = h.scrollTop || document.body.scrollTop;
+    var height = h.scrollHeight - h.clientHeight;
+    var p = height > 0 ? (top / height) * 100 : 0;
+    progress.style.width = p + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? count + 1 : count - 1;
+      if(liked){ showToast('已标记喜欢，感谢你的支持'); }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该樱花案例' : '已取消收藏');
+    });
+  });
+
+  // 案例筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var works = document.querySelectorAll('#workGrid .work');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (cat === 'all') || (w.getAttribute('data-cat') === cat);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      var panel = item.querySelector('.faq-a');
+      panel.style.maxHeight = opened ? (panel.scrollHeight + 40) + 'px' : '0px';
+    });
+  });
+
+  // 城市检索
+  var cityData = {
+    '南京': '南京覆盖玄武湖、鸡鸣寺、明孝陵等樱花点位，三月中旬至四月上旬可拍。',
+    '武汉': '武汉覆盖东湖樱园、武汉大学周边与江滩花道，花期集中在三月中下旬。',
+    '杭州': '杭州覆盖太子湾、乌龟潭与西湖沿线，适合清晨与傍晚两个时段拍摄。',
+    '北京': '北京覆盖玉渊潭与园林景区，花期较晚，四月上旬为较佳窗口。',
+    '成都': '成都覆盖植物园与城市公园花道，适合生活方式类内容取景。',
+    '无锡': '无锡覆盖鼋头渚核心赏樱区，天麻传媒樱花可提供湖景与花林双场景方案。'
+  };
+  var searchInput = document.getElementById('citySearch');
+  var searchResult = document.getElementById('searchResult');
+  function doSearch(){
+    var key = searchInput.value.trim();
+    if(!key){
+      searchResult.textContent = '请输入城市名称，例如南京或武汉。';
+      return;
+    }
+    var found = null;
+    for(var city in cityData){
+      if(key.indexOf(city) !== -1 || city.indexOf(key) !== -1){ found = city; break; }
+    }
+    if(found){
+      searchResult.textContent = cityData[found];
+      showToast('已检索到 ' + found + ' 的樱花拍摄点位');
+    }else{
+      searchResult.textContent = '暂未收录「' + key + '」的点位信息，欢迎通过邮箱告知你的拍摄需求。';
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+
+  // 导航高亮
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.setAttribute('aria-current', href === current ? 'true' : 'false');
+      if(href !== current) a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+})();
+</script>
+</body>
+</html>
